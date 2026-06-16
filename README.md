@@ -1,4 +1,4 @@
-# FNLDS: Hybrid Fractal Data Structure
+# FNLDS: Hybrid Fractal Data Structure. ( please note that this project is under research!)
 
 **FNLDS (Fractal-Native Lossless Data Structure)** is a procedural framework that represents high-entropy, ordered datasets as a series of recursive geometric snapshots. It is engineered to capture "irregular topology"—patterns that appear chaotic to standard algorithms but possess underlying scale-invariant self-similarity.
 
@@ -101,7 +101,8 @@ See [benchmarks/](benchmarks/) for detailed performance comparisons against stan
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please feel free to submit pull requests or open issues for bugs and feature requests.
+As being an incomplete project, welcome to share your ideas on  improving this project. 
+
 
 ## 📄 License
 
